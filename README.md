@@ -2,10 +2,10 @@
 
 A 2D pixel-art platformer made in Unity 6 with C#. A young boy is trapped in a strange pixelated world and has to find his way back home.
 
-![Unity](https://img.shields.io/badge/Unity-6000.1.1f1-000000?logo=unity&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?logo=csharp&logoColor=white)
-![Render pipeline](https://img.shields.io/badge/render%20pipeline-URP%202D-blue)
-![License](https://img.shields.io/badge/license-MIT%20(code)-green)
+![Unity](.github/badges/unity-6000-1-1f1.svg)
+![C#](.github/badges/c.svg)
+![Render pipeline](.github/badges/render-pipeline-urp-2d.svg)
+![License](.github/badges/license.svg)-green)
 
 > Early, work-in-progress game project. There is one playable level so far. The wider story (puzzles and portals on the way home) is the plan for later levels and is not in the code yet.
 
