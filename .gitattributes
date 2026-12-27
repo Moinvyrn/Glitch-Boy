@@ -1,0 +1,5 @@
+# Third-party packages and asset packs: keep them out of GitHub's language stats
+Downloads/Glitch-Boy-main/Assets/TextMesh?Pro/** linguist-vendored
+Downloads/Glitch-Boy-main/Assets/SunnyLand?Artwork/** linguist-vendored
+Downloads/Glitch-Boy-main/Assets/Main?menu?with?parallax?FREE/** linguist-vendored
+Downloads/Glitch-Boy-main/Assets/Character_v1/** linguist-vendored
